@@ -1,0 +1,22 @@
+<!doctype html>
+<!-- The picture for shared links to the project page, 1200 by 630. website/pictures.mjs takes it. -->
+<html lang="en">
+  <meta charset="utf-8" />
+  <style>
+    @font-face { font-family: Geist; src: url('../public/fonts/geist-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; }
+    body {
+      display: grid; align-content: center; justify-content: center; height: 100vh; margin: 0; color: #e8edf2; font-family: Geist;
+      background: radial-gradient(60rem 32rem at 50% 50%, #0a0e14 35%, transparent), url('../public/images/doodles.svg') 50% 50% / 609px #0a0e14;
+    }
+    p { margin: 0; }
+    .name { display: flex; align-items: center; justify-content: center; gap: 18px; font-size: 44px; font-weight: 600; letter-spacing: -0.02em; }
+    .name svg { width: 68px; }
+    h1 { margin: 30px 0 34px; font-size: 92px; font-weight: 650; line-height: 1.02; letter-spacing: -0.045em; text-align: center; }
+    .chat { display: grid; gap: 12px; }
+    .chat p { justify-self: start; padding: 16px 32px; border-radius: 40px 40px 40px 10px; background: #1b222d; font-size: 44px; line-height: 1.2; }
+    .chat p + p { justify-self: end; background: #1f6feb; color: #fff; border-radius: 40px 40px 10px 40px; }
+  </style>
+  <p class="name"><!-- mark -->bubblefolio</p>
+  <h1>Your portfolio,<br />as a chat</h1>
+  <div class="chat"><p>Hi 👋</p><p>Who are you?</p></div>
+</html>

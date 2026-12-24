@@ -1,0 +1,20 @@
+name: Something does not work
+description: Please leave out personal data and tokens.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can one see it?
+      description: Steps, a link or a screenshot.
+  - type: input
+    id: where
+    attributes:
+      label: Browser and device
+      placeholder: Safari on iPhone, iOS 27

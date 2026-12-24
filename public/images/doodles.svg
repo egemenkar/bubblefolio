@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="406" height="336" fill="none" stroke="#19212c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- The pattern behind the conversation. Repeats seamlessly. -->
+<defs>
+<g id="bulb"><path d="M14 26.5c-4-3-6-6.5-6-10.500a12 12 0 0 1 24 0c0 4-2 7.5-6 10.500zM15 31h10M17.5 35.500h5M16.5 16.500l3.5 3.5 3.5-3.500M20 20v6"/></g>
+<g id="camera"><path d="M5 12h7l3-5h10l3 5h7v21H5zM30.5 17h.01"/><circle cx="20" cy="22" r="6.5"/></g>
+<g id="sun"><circle cx="20" cy="20" r="7.5"/><path d="M20 7V3.500M20 36.500V33M7 20H3.500M36.5 20H33M10.8 10.8 8.3 8.300M31.7 31.700l-2.5-2.500M29.2 10.800l2.5-2.500M8.3 31.700l2.5-2.5"/></g>
+<g id="headphones"><path d="M6 25v-4a14 14 0 0 1 28 0v4M6 23.500h5.500V34H9a3 3 0 0 1-3-3zM34 23.500h-5.500V34H31a3 3 0 0 0 3-3z"/></g>
+<g id="rocket"><path d="M20 4c6 5 8 11 8 17l-3 6H15l-3-6c0-6 2-12 8-17zM12 19.500l-6 7v6l8-5.500M28 19.500l6 7v6L26 27M17 31l3 6 3-6"/><circle cx="20" cy="16" r="3"/></g>
+<g id="glasses"><circle cx="11.5" cy="22" r="6.5"/><circle cx="28.5" cy="22" r="6.5"/><path d="M18 21c1-1.5 3-1.5 4 0M5 21l2.5-8.500M35 21l-2.5-8.5"/></g>
+<g id="bicycle"><circle cx="9" cy="26" r="6.5"/><circle cx="31" cy="26" r="6.5"/><path d="M9 26l6-12h11l5 12M15 14l5 12H9M20 26l6-12M12 14h5M26 14l-1.5-4.500H29"/></g>
+<g id="heart"><path d="M20 33C9 25.5 5 20.5 5 15a7.5 7.5 0 0 1 15-1.500A7.5 7.5 0 0 1 35 15c0 5.5-4 10.5-15 18z"/></g>
+<g id="plant"><path d="M12 25h16l-2 11H14zM20 25V13M20 18c-7.5 0-10-4-10-9 7 0 10 3 10 9zM20 13c0-6 3-8.5 9-8.5 0 5.5-3 8.5-9 8.500z"/></g>
+<g id="pencil"><path d="M6 34l2-9L26 7l7 7-18 18zM22 11l7 7M8 25l7 7"/></g>
+<g id="house"><path d="M5 20 20 6l15 14M10 16v18h20V16M17 34v-9h6v9"/></g>
+<g id="envelope"><path d="M5 10h30v21H5zM5 11l15 11.500L35 11"/></g>
+<g id="tree"><path d="M20 36V21M20 29l5-4M20 4.500c-7 0-11 5-9 10.5-5 2-5 11 3 11h12c8 0 8-9 3-11 2-5.5-2-10.5-9-10.500z"/></g>
+<g id="icecream"><path d="M11.5 18 20 36l8.5-18zM11 18a9 9 0 0 1 18 0zM20 9V6.5"/></g>
+<g id="music"><circle cx="10.5" cy="30.5" r="4"/><circle cx="28" cy="26.5" r="4"/><path d="M14.5 30.500V9L32 5v21.500M14.5 15 32 11"/></g>
+<g id="umbrella"><path d="M6 20.500a14 14 0 0 1 28 0zM20 20.500V32a3.5 3.5 0 0 1-7 0M20 6.500V3.5"/></g>
+<g id="clock"><circle cx="20" cy="20" r="14"/><path d="M20 11v9l6 4"/></g>
+<g id="trophy"><path d="M12 6h16v9.500a8 8 0 0 1-16 0zM12 9H6c0 6 2 8.5 6.5 9M28 9h6c0 6-2 8.5-6.5 9M20 23.500V31M13 35h14l-2-4H15z"/></g>
+<g id="pin"><path d="M20 36C12 26.5 8 21 8 15.500a12 12 0 0 1 24 0C32 21 28 26.5 20 36z"/><circle cx="20" cy="15.5" r="4.5"/></g>
+<g id="key"><circle cx="12" cy="28" r="6.5"/><path d="M16.7 23.3 33 7M27.5 12.500l4.5 4.500M22 18l3.5 3.5"/></g>
+<g id="calendar"><path d="M6 9h28v25H6zM6 17h28M13 5.500v7M27 5.500v7M13 23.500h.01M20 23.500h.01M27 23.500h.01M13 28.500h.01M20 28.500h.01"/></g>
+<g id="compass"><circle cx="20" cy="21" r="14"/><path d="M26 14.5l-3.5 9-8.5 4 3.5-9zM20 21h.01M20 7V3.5M17.5 3.5h5"/></g>
+<g id="bell"><path d="M10 28c3-3 3-7 3.5-12a6.5 6.5 0 0 1 13 0C27 21 27 25 30 28zM17.5 31.5a2.5 2.5 0 0 0 5 0"/><circle cx="20" cy="6.5" r="2.5"/></g>
+<g id="code"><path d="M12 11 3 20l9 9M28 11l9 9-9 9M23.5 7l-7 26"/></g>
+<g id="braces"><path d="M15 6c-5 0-5.5 3-5.5 7S9 19 5 20c4 1 4.5 3 4.5 7s.5 7 5.5 7M25 6c5 0 5.5 3 5.5 7s.5 6 4.5 7c-4 1-4.5 3-4.5 7s-.5 7-5.5 7M16 20h.01M20 20h.01M24 20h.01"/></g>
+<g id="terminal"><rect x="4" y="7" width="32" height="26" rx="4"/><path d="M4 14h32M10 20l4.5 3.5L10 27M18 27.5h7M9 10.5h.01M13 10.5h.01"/></g>
+<g id="laptop"><rect x="8" y="8" width="24" height="17" rx="2.5"/><path d="M3 29h34l-2.5 4h-29zM17 13l-3.5 3.5L17 20M23 13l3.5 3.5L23 20"/></g>
+<g id="git"><circle cx="11" cy="8.5" r="3.8"/><circle cx="11" cy="31.5" r="3.8"/><circle cx="29" cy="13" r="3.8"/><path d="M11 12.3v15.400M29 16.8c0 7-9 6-17.5 11"/></g>
+<g id="cursor"><path d="M9 6l22 12.5-10 2.5-5 9.5z"/></g>
+<g id="bug"><path d="M12 21a8 8 0 0 1 16 0v4a8 8 0 0 1-16 0zM20 15v18M14.5 14.5c0-7.5 11-7.5 11 0M12 20l-6-3.5M12 25H5M13 29.5 8 34M28 20l6-3.5M28 25h7M27 29.5l5 4.5M16 8l-2.5-3.5M24 8l2.5-3.5"/></g>
+<g id="phone"><rect x="11" y="4" width="18" height="32" rx="4"/><path d="M17.5 8h5M17 16l7.5 4.5L17 25z"/></g>
+<g id="database"><ellipse cx="20" cy="9" rx="12" ry="4"/><path d="M8 9v22c0 2.2 5.400 4 12 4s12-1.8 12-4V9M8 16.5c0 2.2 5.400 4 12 4s12-1.8 12-4M8 24c0 2.2 5.400 4 12 4s12-1.8 12-4"/></g>
+<g id="cloud"><path d="M12 30a7 7 0 0 1-1.5-13.8 9.5 9.5 0 0 1 18.3-1.7A8 8 0 0 1 28.5 30z"/></g>
+<g id="chat"><path d="M8 7h24a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H19l-8 6v-6H8a4 4 0 0 1-4-4V11a4 4 0 0 1 4-4zM13 17.5h.01M20 17.5h.01M27 17.5h.01"/></g>
+<g id="plane"><path d="M4 18 36 6l-7 27-9-8zM20 25 36 6M20 25v9l4.5-5.5"/></g>
+<g id="gamepad"><path d="M12 11h16c7 0 9 17 5.5 19.5S27 25 24 25h-8c-3 0-6 8-9.5 5.5S5 11 12 11zM13 15v6M10 18h6M25 16h.01M28.5 20h.01"/></g>
+<g id="mug"><path d="M7 13h20v13a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6zM27 16.5h2.5a4.5 4.5 0 0 1 0 9H27M13 9c0-2.5 2.5-2.5 2.5-5M20 9c0-2.5 2.5-2.5 2.5-5"/></g>
+<g id="book"><path d="M20 11c-4-3-10-3.5-16-2.5V31c6-1 12-.5 16 2.5 4-3 10-3.5 16-2.5V8.5C30 7.5 24 8 20 11zM20 11v22.5M9 14.5c2.5 0 4.5.3 6.5 1M9 20c2.5 0 4.5.3 6.5 1M31 14.5c-2.5 0-4.5.3-6.5 1"/></g>
+<g id="quill"><path d="M34 4C18 6 11 17 8 35M34 4c2 11-6 20-22 20M22 13l1 7M28 8.5l1 6"/></g>
+<g id="grad"><path d="M20 8 2.5 16.5 20 25l17.5-8.5zM10 20.5V29c5 4.5 15 4.5 20 0v-8.5M34.5 18v10"/></g>
+<g id="box"><path d="M20 4l15 7.5v17L20 36 5 28.5v-17zM5 11.5 20 19l15-7.5M20 19v17M12.5 7.7l15 7.5v6"/></g>
+</defs>
+<use href="#bulb" transform="translate(28.6 28.7) rotate(-1) scale(1.13) translate(-20 -20)"/>
+<g transform="translate(43.1 57.2)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#code" transform="translate(84.5 28.1) rotate(12) scale(1.09) translate(-20 -20)"/>
+<g transform="translate(99 55)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#plant" transform="translate(141.7 31.7) rotate(-18) scale(1.10) translate(-20 -20)"/>
+<g transform="translate(156.2 62.5)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#bicycle" transform="translate(204.2 29.4) rotate(-19) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(218.7 54.7)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#terminal" transform="translate(258.5 24.9) rotate(-1) scale(1.00) translate(-20 -20)"/>
+<use href="#terminal" transform="translate(258.5 360.9) rotate(-1) scale(1.00) translate(-20 -20)"/>
+<g transform="translate(273 55)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#book" transform="translate(319.2 29.7) rotate(6) scale(1.07) translate(-20 -20)"/>
+<g transform="translate(333.7 56.4)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#cursor" transform="translate(-25 33.9) rotate(-3) scale(1.12) translate(-20 -20)"/>
+<use href="#cursor" transform="translate(381 33.9) rotate(-3) scale(1.12) translate(-20 -20)"/>
+<g transform="translate(395.5 60.7)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#pencil" transform="translate(54.6 87.2) rotate(-2) scale(1.06) translate(-20 -20)"/>
+<g transform="translate(69.1 117.3)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#camera" transform="translate(112 80.5) rotate(-1) scale(1.13) translate(-20 -20)"/>
+<g transform="translate(126.5 107.9)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#git" transform="translate(170.6 85.6) rotate(-9) scale(1.11) translate(-20 -20)"/>
+<g transform="translate(185.1 112.5)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#tree" transform="translate(235.7 87.1) rotate(-10) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(250.2 112.5)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#pin" transform="translate(292.4 80.1) rotate(-2) scale(1.08) translate(-20 -20)"/>
+<g transform="translate(306.9 109.5)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#headphones" transform="translate(345 85.7) rotate(-3) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(359.5 112.3)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#laptop" transform="translate(3.8 87.6) rotate(15) scale(1.04) translate(-20 -20)"/>
+<use href="#laptop" transform="translate(409.8 87.6) rotate(15) scale(1.04) translate(-20 -20)"/>
+<g transform="translate(18.3 115)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#braces" transform="translate(31.8 141.7) rotate(20) scale(1.01) translate(-20 -20)"/>
+<g transform="translate(46.3 168.3)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#box" transform="translate(89.2 137.9) rotate(-17) scale(1.04) translate(-20 -20)"/>
+<g transform="translate(103.7 166.4)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#rocket" transform="translate(142.9 141.2) rotate(-2) scale(1.05) translate(-20 -20)"/>
+<g transform="translate(157.4 169.1)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#envelope" transform="translate(203.6 144.4) rotate(-14) scale(1.03) translate(-20 -20)"/>
+<g transform="translate(218.1 174.3)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#phone" transform="translate(259 136.3) rotate(18) scale(1.10) translate(-20 -20)"/>
+<g transform="translate(273.5 167)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#music" transform="translate(322.1 141.2) rotate(-16) scale(1.06) translate(-20 -20)"/>
+<g transform="translate(336.6 172)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#house" transform="translate(374.9 142.5) rotate(13) scale(1.04) translate(-20 -20)"/>
+<g transform="translate(389.4 169.2)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#sun" transform="translate(55.4 198.6) rotate(-11) scale(1.01) translate(-20 -20)"/>
+<g transform="translate(69.9 228.8)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#bug" transform="translate(116.9 193.4) rotate(-12) scale(1.13) translate(-20 -20)"/>
+<g transform="translate(131.4 220)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#quill" transform="translate(173.6 190.7) rotate(-5) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(188.1 216.5)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#glasses" transform="translate(230.9 200.7) rotate(6) scale(1.14) translate(-20 -20)"/>
+<g transform="translate(245.4 229.2)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#database" transform="translate(287.1 190.4) rotate(16) scale(1.00) translate(-20 -20)"/>
+<g transform="translate(301.6 221.2)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#icecream" transform="translate(344.2 197.6) rotate(9) scale(1.07) translate(-20 -20)"/>
+<g transform="translate(358.7 228.6)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#plane" transform="translate(-3.4 196.6) rotate(4) scale(1.10) translate(-20 -20)"/>
+<use href="#plane" transform="translate(402.6 196.6) rotate(4) scale(1.10) translate(-20 -20)"/>
+<g transform="translate(11.1 226.3)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#grad" transform="translate(32.3 250.2) rotate(16) scale(1.10) translate(-20 -20)"/>
+<g transform="translate(46.8 277.7)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#chat" transform="translate(89.3 256.4) rotate(5) scale(1.08) translate(-20 -20)"/>
+<g transform="translate(103.8 284.9)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#compass" transform="translate(145.9 247) rotate(20) scale(1.09) translate(-20 -20)"/>
+<g transform="translate(160.4 276.3)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#calendar" transform="translate(202.1 254.8) rotate(-2) scale(1.08) translate(-20 -20)"/>
+<g transform="translate(216.6 280.3)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#key" transform="translate(263 246.4) rotate(-1) scale(1.08) translate(-20 -20)"/>
+<g transform="translate(277.5 275.5)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#cloud" transform="translate(319 253.4) rotate(-10) scale(1.13) translate(-20 -20)"/>
+<g transform="translate(333.5 280.2)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#bell" transform="translate(378.4 248.4) rotate(16) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(392.9 276.1)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#gamepad" transform="translate(61.1 305.9) rotate(-12) scale(1.09) translate(-20 -20)"/>
+<g transform="translate(75.6 -0.2)"><circle cx="0" cy="0" r="2.6"/></g>
+<g transform="translate(75.6 335.8)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#heart" transform="translate(119.3 -23.4) rotate(3) scale(1.05) translate(-20 -20)"/>
+<use href="#heart" transform="translate(119.3 312.6) rotate(3) scale(1.05) translate(-20 -20)"/>
+<g transform="translate(133.8 2.4)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<g transform="translate(133.8 338.4)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<use href="#umbrella" transform="translate(174 -24) rotate(8) scale(1.12) translate(-20 -20)"/>
+<use href="#umbrella" transform="translate(174 312) rotate(8) scale(1.12) translate(-20 -20)"/>
+<g transform="translate(188.5 2.7)"><circle cx="0" cy="0" r="1.4"/></g>
+<g transform="translate(188.5 338.7)"><circle cx="0" cy="0" r="1.4"/></g>
+<use href="#mug" transform="translate(229.4 307.4) rotate(-11) scale(1.04) translate(-20 -20)"/>
+<g transform="translate(243.9 0.2)"><path d="M-3 0h6M0-3v6"/></g>
+<g transform="translate(243.9 336.2)"><path d="M-3 0h6M0-3v6"/></g>
+<use href="#clock" transform="translate(290 305.8) rotate(19) scale(1.12) translate(-20 -20)"/>
+<g transform="translate(304.5 -4.8)"><circle cx="0" cy="0" r="2"/></g>
+<g transform="translate(304.5 331.2)"><circle cx="0" cy="0" r="2"/></g>
+<use href="#braces" transform="translate(344.3 -23.5) rotate(8) scale(1.01) translate(-20 -20)"/>
+<use href="#braces" transform="translate(344.3 312.5) rotate(8) scale(1.01) translate(-20 -20)"/>
+<g transform="translate(358.8 3.3)"><circle cx="0" cy="0" r="2.6"/></g>
+<g transform="translate(358.8 339.3)"><circle cx="0" cy="0" r="2.6"/></g>
+<use href="#trophy" transform="translate(2.3 302.2) rotate(-2) scale(1.02) translate(-20 -20)"/>
+<use href="#trophy" transform="translate(408.3 302.2) rotate(-2) scale(1.02) translate(-20 -20)"/>
+<g transform="translate(16.8 -3.8)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+<g transform="translate(16.8 332.2)"><path d="M0-4C.6-1 1-.6 4 0 1 .6.6 1 0 4-.6 1-1 .6-4 0-1-.6-.6-1 0-4z"/></g>
+</svg>

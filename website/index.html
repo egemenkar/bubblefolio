@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0e14" />
+    <meta name="color-scheme" content="dark" />
+    <title>bubblefolio: your portfolio, as a chat</title>
+    <meta name="description" content="An open source portfolio template that feels like a chat. Visitors ask, you have already answered, and their messages land in your Telegram. Set up by your coding agent." />
+    <link rel="canonical" href="https://egemenkar.github.io/bubblefolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="bubblefolio: your portfolio, as a chat" />
+    <meta property="og:description" content="Open source. Visitors ask, you have already answered, and their messages land in your Telegram." />
+    <meta property="og:url" content="https://egemenkar.github.io/bubblefolio/" />
+    <meta property="og:image" content="https://egemenkar.github.io/bubblefolio/card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A short chat: Hi. Who are you?" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <style>
+      @font-face { font-family: Geist; src: url('fonts/geist-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+      :root {
+        --deep: #0a0e14; --raised: #1b222d; --line: #29323f; --text: #e8edf2; --soft: #98a4b5; --blue: #1f6feb; --accent: #7db4ff;
+        --phone: 23.5rem;
+        color-scheme: dark;
+      }
+      * { box-sizing: border-box; margin: 0; }
+      html { background: var(--deep); scroll-behavior: smooth; }
+      body {
+        color: var(--text); font: 400 1.0625rem/1.5 Geist, system-ui, sans-serif;
+        background: linear-gradient(rgb(10 14 20 / 50%) 0 0), url('images/doodles.svg') 50% 0; -webkit-font-smoothing: antialiased; text-wrap: pretty;
+      }
+      a { color: var(--accent); text-underline-offset: 0.2em; }
+      :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      svg { flex: none; }
+      .page { max-width: 70rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+
+      header { display: flex; align-items: center; justify-content: space-between; padding-block: 1.25rem; }
+      header a { display: flex; align-items: center; gap: 0.625rem; color: var(--text); text-decoration: none; font-weight: 600; }
+      header a + a { color: var(--soft); font-weight: 500; font-size: 0.9375rem; }
+      header a + a:hover { color: var(--text); }
+
+      .layout { display: grid; grid-template-columns: minmax(0, 1fr) var(--phone); column-gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+
+      .intro { padding-block: clamp(1.5rem, 6vh, 4.5rem) 3.5rem; }
+      h1 { font-size: clamp(2.625rem, 6.2vw, 4.25rem); line-height: 1.02; letter-spacing: -0.045em; font-weight: 650; text-wrap: balance; }
+      .intro > p { margin-top: 1.25rem; max-width: 34rem; font-size: 1.1875rem; color: var(--soft); }
+      .actions { display: flex; flex-wrap: wrap; gap: 0.625rem; margin-top: 1.75rem; }
+      .button {
+        display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.875rem; padding: 0.5rem 1.25rem; border: 1px solid var(--line); border-radius: 1.5rem;
+        background: var(--deep); color: var(--text); font: inherit; font-weight: 500; text-decoration: none; cursor: pointer;
+      }
+      .button:hover { border-color: var(--soft); }
+      .button.main { background: var(--blue); border-color: var(--blue); }
+      .button.main:hover { background: #2f7bf0; }
+
+      .prompt { margin-top: 2.25rem; max-width: 36rem; border: 1px solid var(--line); border-radius: 1.25rem; background: var(--deep); overflow: hidden; }
+      .prompt div { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.625rem 0.625rem 0.625rem 1.125rem; border-bottom: 1px solid var(--line); color: var(--soft); font-size: 0.9375rem; }
+      .prompt button { min-height: 2.25rem; padding: 0.25rem 1rem; border: 0; border-radius: 1.125rem; background: var(--raised); color: var(--text); font: inherit; font-weight: 500; cursor: pointer; }
+      .prompt button:hover { background: var(--line); }
+      .prompt p { padding: 1rem 1.125rem 1.125rem; }
+
+      /* Never cropped: the height of the window decides how large it is. */
+      .live { position: sticky; top: 1.5rem; justify-self: center; margin-block: 1rem 3rem; text-align: center; }
+      .live img { display: block; width: auto; max-width: 100%; height: min(47rem, 100vh - 10rem); border: 0.5rem solid #232b37; border-radius: 2.75rem; transition: border-color 0.15s; }
+      .live a { display: block; text-decoration: none; font-weight: 500; }
+      .live a:hover img { border-color: #36425a; }
+      .live span { display: block; margin-top: 0.875rem; }
+      .live a:hover span { text-decoration: underline; }
+
+      /* The rest is told the way the sites are: questions on the right, answers on the left. */
+      .thread { display: flex; flex-direction: column; align-items: flex-start; gap: 0.25rem; max-width: 36rem; padding-bottom: 4rem; }
+      .thread > * { max-width: 88%; padding: 0.625rem 1rem; border-radius: 1.25rem; background: var(--raised); }
+      .thread > h2 { align-self: flex-end; margin-block: 2.25rem 0.5rem; background: var(--blue); font-size: 1.0625rem; font-weight: 450; border-bottom-right-radius: 0.375rem; }
+      .thread > h2:first-child { margin-top: 0; }
+      .thread > :has(+ h2), .thread > :last-child { border-bottom-left-radius: 0.375rem; }
+      .thread ol, .thread ul { list-style: none; padding-block: 0.375rem; width: 88%; }
+      .thread li { display: grid; grid-template-columns: 4.75rem 1fr; gap: 0.75rem; align-items: baseline; padding-block: 0.5rem; }
+      .thread li + li { border-top: 1px solid var(--line); }
+      .thread ol { counter-reset: step; }
+      .thread ol li { grid-template-columns: 1rem 1fr; counter-increment: step; }
+      .thread ol li::before { content: counter(step); color: var(--accent); font-weight: 600; }
+      .thread ul b { font-weight: 600; }
+      .thread ul span { color: var(--soft); }
+      .thread .actions { margin-top: 0.5rem; padding: 0; background: none; max-width: 100%; }
+
+      footer { border-top: 1px solid var(--line); background: var(--deep); color: var(--soft); font-size: 0.9375rem; }
+      footer .page { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; justify-content: space-between; padding-block: 1.5rem; }
+      footer a { color: inherit; }
+      footer a:hover { color: var(--text); }
+
+      @media (max-width: 58rem) {
+        .layout { display: flex; flex-direction: column; align-items: stretch; }
+        .layout > div:first-child { display: contents; }
+        .live { order: 1; position: static; margin: 0 auto 3.5rem; }
+        .live img { width: min(100%, 21rem); height: auto; }
+        .thread { order: 2; }
+        .intro { padding-bottom: 2.5rem; }
+        .thread { max-width: none; }
+      }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+  </head>
+  <body>
+    <header class="page">
+      <a href="./"><img src="favicon.svg" alt="" width="32" height="32" /> bubblefolio</a>
+      <a href="https://github.com/egemenkar/bubblefolio">GitHub</a>
+    </header>
+
+    <main class="page layout">
+      <div>
+        <section class="intro">
+          <h1>Your portfolio, as a chat</h1>
+          <p>Visitors ask, and you have already answered. When they leave a message, it lands on your phone. Open source, and set up by your coding agent.</p>
+          <div class="actions">
+            <a class="button main" href="https://github.com/egemenkar/bubblefolio">
+              <svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.8 6.2.8-4.5 4.4 1.1 6.3-5.6-3-5.6 3 1.1-6.3L3 9.6l6.2-.8z" /></svg>
+              Star on GitHub
+            </a>
+            <a class="button" href="https://github.com/egemenkar/bubblefolio/generate">Use this template</a>
+          </div>
+          <div class="prompt">
+            <div>Give this to your coding agent, with your CV <button type="button" id="copy">Copy</button></div>
+            <p id="prompt">Set up https://github.com/egemenkar/bubblefolio as my portfolio. Read AGENTS.md first and follow “Set it up for someone”. My CV is attached.</p>
+          </div>
+        </section>
+
+        <section class="thread" aria-label="Questions and answers">
+          <h2>What is it?</h2>
+          <p>A website for one person, in the form of a chat. Visitors pick a question or type one, and get an answer you wrote yourself.</p>
+          <p>There is no AI in the chat. It recognises common ways of asking, typing errors included. When it does not know something, it says so and offers to pass on a message.</p>
+
+          <h2>How do I get my own?</h2>
+          <ol>
+            <li>Give your agent the text above and your CV.</li>
+            <li>It makes a copy, writes your answers and asks about what the CV does not say. The instructions are strict: invent nothing.</li>
+            <li>You read everything, connect your Telegram and put it online.</li>
+          </ol>
+          <p>You can do it <a href="https://github.com/egemenkar/bubblefolio#by-hand">by hand</a>, too. Everything personal is in one folder.</p>
+
+          <h2>Where do messages go?</h2>
+          <p>To your Telegram, with the visitor’s email so you can write back. Visitors agree first, and the site stores nothing on a server.</p>
+
+          <h2>Is it fast?</h2>
+          <ul>
+            <li><b>&lt; 15 kB</b><span>for the whole page, styles and script included</span></li>
+            <li><b>1 file</b><span>is enough for the conversation to start</span></li>
+            <li><b>0</b><span>frameworks and runtime dependencies</span></li>
+          </ul>
+
+          <h2>What does it cost?</h2>
+          <p>Nothing. The code is free under the MIT license, Telegram bots are free, and the free plan of Vercel covers personal, non-commercial sites.</p>
+
+          <h2>Can I help?</h2>
+          <p>Please do. A star helps others find it. Next on the list: more languages, a light theme, and messages to Discord, Slack or by email.</p>
+          <div class="actions">
+            <a class="button" href="https://github.com/egemenkar/bubblefolio/issues">Pick something to build</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="live">
+        <a href="https://www.egmn.dev/">
+          <img src="phone.webp" alt="The site on a phone: Egemen says hi, introduces himself and offers a few questions to pick from" width="780" height="1560" />
+          <span>Try it live on egmn.dev</span>
+        </a>
+      </div>
+    </main>
+
+    <footer>
+      <div class="page">
+        <span>Made by <a href="https://www.egmn.dev">Egemen Kar</a>. MIT license.</span>
+        <a href="https://github.com/egemenkar/bubblefolio">github.com/egemenkar/bubblefolio</a>
+      </div>
+    </footer>
+
+    <script>
+      const copy = document.getElementById('copy')
+      copy.addEventListener('click', async () => {
+        const prompt = document.getElementById('prompt')
+        try {
+          await navigator.clipboard.writeText(prompt.textContent.replace(/[“”]/g, '"'))
+          copy.textContent = 'Copied'
+          setTimeout(() => { copy.textContent = 'Copy' }, 2000)
+        }
+        catch {
+          getSelection().selectAllChildren(prompt)
+        }
+      })
+    </script>
+  </body>
+</html>

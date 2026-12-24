@@ -1,0 +1,24 @@
+# Build outputs
+dist
+.ssr
+.vercel
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# The built project page
+website/dist
